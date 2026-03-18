@@ -9,7 +9,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/CristhianAgudelo948)
 [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CristhianAgudelo948)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)]()
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:juegosjuego948@gmail.com)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=CristhianAgudelo948&color=00D4FF&style=for-the-badge&label=PROFILE+VIEWS)
 
@@ -165,7 +165,7 @@ Soy un desarrollador junior apasionado por **Python** y las herramientas de **In
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/Conectemos%20en%20LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/CristhianAgudelo948)
-[![Email](https://img.shields.io/badge/Escríbeme%20un%20Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu@email.com)
+[![Email](https://img.shields.io/badge/Escríbeme%20un%20Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:juegosjuego948@gmail.com)
 [![GitHub](https://img.shields.io/badge/Sígueme%20en%20GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CristhianAgudelo948)
 
 <br/>
@@ -177,4 +177,3 @@ Soy un desarrollador junior apasionado por **Python** y las herramientas de **In
 *⭐ Si algo de lo que construyo te resulta útil, considera dejar una estrella — significa mucho para un dev en crecimiento.*
 
 </div>
-# Cristhian
